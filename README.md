@@ -156,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/adityasipani/Leetcode_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1306-jump-game-iii](https://github.com/adityasipani/Leetcode_Questions/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/adityasipani/Leetcode_Questions/tree/main/1345-jump-game-iv/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/adityasipani/Leetcode_Questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -194,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/adityasipani/Leetcode_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1306-jump-game-iii](https://github.com/adityasipani/Leetcode_Questions/tree/main/1306-jump-game-iii/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/adityasipani/Leetcode_Questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/adityasipani/Leetcode_Questions/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -263,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/adityasipani/Leetcode_Questions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/adityasipani/Leetcode_Questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/adityasipani/Leetcode_Questions/tree/main/3310-remove-methods-from-project/) | Medium |
@@ -317,4 +320,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/adityasipani/Leetcode_Questions/tree/main/1201-ugly-number-iii/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
