@@ -115,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3121-count-the-number-of-special-characters-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityasipani/Leetcode_Questions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityasipani/Leetcode_Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -175,10 +176,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2553-separate-the-digits-in-an-array](https://github.com/adityasipani/Leetcode_Questions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/adityasipani/Leetcode_Questions/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityasipani/Leetcode_Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/0496-next-greater-element-i/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityasipani/Leetcode_Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
