@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1732-find-the-highest-altitude](https://github.com/adityasipani/Leetcode_Questions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1840-maximum-building-height](https://github.com/adityasipani/Leetcode_Questions/tree/main/1840-maximum-building-height/) | Hard |
 | [1861-rotating-the-box](https://github.com/adityasipani/Leetcode_Questions/tree/main/1861-rotating-the-box/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasipani/Leetcode_Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/adityasipani/Leetcode_Questions/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/adityasipani/Leetcode_Questions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/adityasipani/Leetcode_Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -82,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adityasipani/Leetcode_Questions/tree/main/0048-rotate-image/) | Medium |
 | [1861-rotating-the-box](https://github.com/adityasipani/Leetcode_Questions/tree/main/1861-rotating-the-box/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasipani/Leetcode_Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/adityasipani/Leetcode_Questions/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/adityasipani/Leetcode_Questions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3225-maximum-score-from-grid-operations](https://github.com/adityasipani/Leetcode_Questions/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
@@ -180,6 +182,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1306-jump-game-iii](https://github.com/adityasipani/Leetcode_Questions/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/adityasipani/Leetcode_Questions/tree/main/1345-jump-game-iv/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasipani/Leetcode_Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/adityasipani/Leetcode_Questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/adityasipani/Leetcode_Questions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/adityasipani/Leetcode_Questions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
@@ -223,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/adityasipani/Leetcode_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1306-jump-game-iii](https://github.com/adityasipani/Leetcode_Questions/tree/main/1306-jump-game-iii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasipani/Leetcode_Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/adityasipani/Leetcode_Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2685-count-the-number-of-complete-components](https://github.com/adityasipani/Leetcode_Questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/adityasipani/Leetcode_Questions/tree/main/3310-remove-methods-from-project/) | Medium |
