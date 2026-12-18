@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/adityasipani/Leetcode_Questions/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityasipani/Leetcode_Questions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adityasipani/Leetcode_Questions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasipani/Leetcode_Questions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
@@ -101,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/adityasipani/Leetcode_Questions/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adityasipani/Leetcode_Questions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3225-maximum-score-from-grid-operations](https://github.com/adityasipani/Leetcode_Questions/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasipani/Leetcode_Questions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3660-jump-game-ix](https://github.com/adityasipani/Leetcode_Questions/tree/main/3660-jump-game-ix/) | Medium |
@@ -116,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1871-jump-game-vii](https://github.com/adityasipani/Leetcode_Questions/tree/main/1871-jump-game-vii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/adityasipani/Leetcode_Questions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/adityasipani/Leetcode_Questions/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasipani/Leetcode_Questions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 ## String
@@ -374,4 +377,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/adityasipani/Leetcode_Questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasipani/Leetcode_Questions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
