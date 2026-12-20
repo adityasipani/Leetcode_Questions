@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adityasipani/Leetcode_Questions/tree/main/0048-rotate-image/) | Medium |
+| [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
 | [0396-rotate-function](https://github.com/adityasipani/Leetcode_Questions/tree/main/0396-rotate-function/) | Medium |
 | [0496-next-greater-element-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0994-rotting-oranges](https://github.com/adityasipani/Leetcode_Questions/tree/main/0994-rotting-oranges/) | Medium |
@@ -74,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adityasipani/Leetcode_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/adityasipani/Leetcode_Questions/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1840-maximum-building-height](https://github.com/adityasipani/Leetcode_Questions/tree/main/1840-maximum-building-height/) | Hard |
@@ -394,4 +396,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityasipani/Leetcode_Questions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
