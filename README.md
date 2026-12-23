@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adityasipani/Leetcode_Questions/tree/main/0048-rotate-image/) | Medium |
 | [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
+| [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0396-rotate-function](https://github.com/adityasipani/Leetcode_Questions/tree/main/0396-rotate-function/) | Medium |
 | [0496-next-greater-element-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0733-flood-fill](https://github.com/adityasipani/Leetcode_Questions/tree/main/0733-flood-fill/) | Easy |
@@ -90,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/adityasipani/Leetcode_Questions/tree/main/0048-rotate-image/) | Medium |
+| [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/adityasipani/Leetcode_Questions/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/adityasipani/Leetcode_Questions/tree/main/0994-rotting-oranges/) | Medium |
 | [1861-rotating-the-box](https://github.com/adityasipani/Leetcode_Questions/tree/main/1861-rotating-the-box/) | Medium |
@@ -198,6 +200,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/adityasipani/Leetcode_Questions/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/adityasipani/Leetcode_Questions/tree/main/0994-rotting-oranges/) | Medium |
@@ -247,6 +250,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/adityasipani/Leetcode_Questions/tree/main/0733-flood-fill/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/adityasipani/Leetcode_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -318,6 +322,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/adityasipani/Leetcode_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/adityasipani/Leetcode_Questions/tree/main/2076-process-restricted-friend-requests/) | Hard |
