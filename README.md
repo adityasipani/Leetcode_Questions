@@ -177,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/adityasipani/Leetcode_Questions/tree/main/0061-rotate-list/) | Medium |
+| [0146-lru-cache](https://github.com/adityasipani/Leetcode_Questions/tree/main/0146-lru-cache/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adityasipani/Leetcode_Questions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -192,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adityasipani/Leetcode_Questions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0146-lru-cache](https://github.com/adityasipani/Leetcode_Questions/tree/main/0146-lru-cache/) | Medium |
 | [0169-majority-element](https://github.com/adityasipani/Leetcode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0229-majority-element-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/0496-next-greater-element-i/) | Easy |
@@ -372,6 +374,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/adityasipani/Leetcode_Questions/tree/main/0146-lru-cache/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityasipani/Leetcode_Questions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/adityasipani/Leetcode_Questions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
@@ -451,4 +454,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0169-majority-element](https://github.com/adityasipani/Leetcode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0229-majority-element-ii/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/adityasipani/Leetcode_Questions/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
