@@ -1,34 +1,30 @@
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        unordered_map<int,int>freq; //element and its freq
+        unordered_map<int,int>freq;
+        int n =nums.size();
 
         for(int num:nums){
             freq[num]++;
         }
+        
+        vector<vector<int>>buckets(n+1);
 
-        //create a min heap
-        priority_queue<pair<int,int>,vector<pair<int,int>>,greater<pair<int,int>>>minHeap;
+        for(auto it:freq){
+            buckets[it.second].push_back(it.first);
+        }
+     vector<int>ans;
 
-        //insert elements and maintain the heap size;
+     for(int i =n;i>=1;i--){
+        for(int num:buckets[i]){
+            ans.push_back(num);
 
-        for(auto it :freq){
-            minHeap.push({it.second,it.first});
-
-            if(minHeap.size()> k){
-                minHeap.pop();
+            if(ans.size()==k){
+                return ans;
             }
         }
+     }
 
-        vector<int>ans;
-
-        while(!minHeap.empty()){
-            ans.push_back(minHeap.top().second);
-            minHeap.pop();
-        }
-
-        return ans;
-
-
-    }
+    return ans;
+}
 };
