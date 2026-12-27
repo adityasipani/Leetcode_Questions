@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/adityasipani/Leetcode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0229-majority-element-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0229-majority-element-ii/) | Medium |
+| [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/adityasipani/Leetcode_Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0396-rotate-function](https://github.com/adityasipani/Leetcode_Questions/tree/main/0396-rotate-function/) | Medium |
 | [0496-next-greater-element-i](https://github.com/adityasipani/Leetcode_Questions/tree/main/0496-next-greater-element-i/) | Easy |
@@ -121,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/adityasipani/Leetcode_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/adityasipani/Leetcode_Questions/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
 | [0396-rotate-function](https://github.com/adityasipani/Leetcode_Questions/tree/main/0396-rotate-function/) | Medium |
 | [0542-01-matrix](https://github.com/adityasipani/Leetcode_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0788-rotated-digits](https://github.com/adityasipani/Leetcode_Questions/tree/main/0788-rotated-digits/) | Medium |
@@ -230,6 +232,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
 | [0542-01-matrix](https://github.com/adityasipani/Leetcode_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0672-bulb-switcher-ii/) | Medium |
@@ -479,4 +482,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/adityasipani/Leetcode_Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
