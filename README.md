@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/adityasipani/Leetcode_Questions/tree/main/0015-3sum/) | Medium |
 | [0048-rotate-image](https://github.com/adityasipani/Leetcode_Questions/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/adityasipani/Leetcode_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
@@ -91,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/adityasipani/Leetcode_Questions/tree/main/0015-3sum/) | Medium |
 | [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/adityasipani/Leetcode_Questions/tree/main/0169-majority-element/) | Easy |
@@ -196,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/adityasipani/Leetcode_Questions/tree/main/0015-3sum/) | Medium |
 | [0061-rotate-list](https://github.com/adityasipani/Leetcode_Questions/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 | [1861-rotating-the-box](https://github.com/adityasipani/Leetcode_Questions/tree/main/1861-rotating-the-box/) | Medium |
