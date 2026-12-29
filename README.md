@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0048-rotate-image](https://github.com/adityasipani/Leetcode_Questions/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/adityasipani/Leetcode_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/adityasipani/Leetcode_Questions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/adityasipani/Leetcode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
@@ -91,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/adityasipani/Leetcode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/adityasipani/Leetcode_Questions/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -195,6 +197,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/adityasipani/Leetcode_Questions/tree/main/0061-rotate-list/) | Medium |
+| [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 | [1861-rotating-the-box](https://github.com/adityasipani/Leetcode_Questions/tree/main/1861-rotating-the-box/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adityasipani/Leetcode_Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adityasipani/Leetcode_Questions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
@@ -465,6 +468,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/adityasipani/Leetcode_Questions/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -496,4 +500,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0518-coin-change-ii/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/adityasipani/Leetcode_Questions/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
