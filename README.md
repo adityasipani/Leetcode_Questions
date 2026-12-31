@@ -246,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/adityasipani/Leetcode_Questions/tree/main/0207-course-schedule/) | Medium |
 | [0322-coin-change](https://github.com/adityasipani/Leetcode_Questions/tree/main/0322-coin-change/) | Medium |
 | [0542-01-matrix](https://github.com/adityasipani/Leetcode_Questions/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
@@ -300,6 +301,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/adityasipani/Leetcode_Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/adityasipani/Leetcode_Questions/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/adityasipani/Leetcode_Questions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/adityasipani/Leetcode_Questions/tree/main/0733-flood-fill/) | Easy |
@@ -388,6 +390,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/adityasipani/Leetcode_Questions/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/adityasipani/Leetcode_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1791-find-center-of-star-graph](https://github.com/adityasipani/Leetcode_Questions/tree/main/1791-find-center-of-star-graph/) | Easy |
@@ -451,10 +454,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/adityasipani/Leetcode_Questions/tree/main/0207-course-schedule/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/adityasipani/Leetcode_Questions/tree/main/0207-course-schedule/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityasipani/Leetcode_Questions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
